@@ -5071,9 +5071,9 @@ content_parts.append("""# ======================================================
 @@||dnscrypt.info^$important
 ||shareasale-analytics.com^$important
 ! --- Libera a infraestrutura básica ---
-@@||salesforce.com^$important
-@@||force.com^$important
-@@||static.lightning.force.com^$important
+||salesforce.com^$important
+||force.com^$important
+||static.lightning.force.com^$important
 ! --- Bloqueia apenas os tentáculos de coleta ---
 ||analytics.salesforce.com^
 ||clicks.marketing.salesforce.com^
